@@ -7,7 +7,7 @@
     <application
         android:allowBackup="true"
         android:label="Lucas"
-        android:theme="@android:style/Theme.Material.Light">
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
 
         <activity
             android:name="com.lucas.app.MainActivity"
